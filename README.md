@@ -62,19 +62,11 @@ Add `--no-harness` to run the independent solver. Use `--prepare-only` to valida
 
 ## Citation
 
-If you use Generalist-MRI in your research, please cite [our paper](https://arxiv.org/abs/2612.30321).
-
 ```bibtex
-@misc{xu2026solving3dbrainmri,
-  title         = {Solving {3D} Brain {MRI} Tasks Out of the Box with a Frozen
-                   Multimodal Language Model},
-  author        = {Shuting Xu and Weidong Guo and Yangyang Li and Bingyan Li and
-                   Meng Wang and Lei Liu and Shijing Chen and Hao Zhang and
-                   Yaou Liu and Yi Guo and Yuanyuan Wang and Zeju Li},
-  year          = {2026},
-  eprint        = {2612.30321},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  url           = {https://arxiv.org/abs/2612.30321}
+@misc{generalistMRI,
+  title = {Solving {3D} Brain {MRI} Tasks Out of the Box with a Frozen Multimodal Language Model},
+  author = {Shuting Xu and others},
+  year = {2026},
+  note = {arXiv:2612.30321}
 }
 ```
