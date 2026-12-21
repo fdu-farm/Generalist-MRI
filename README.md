@@ -65,7 +65,9 @@ Add `--no-harness` to run the independent solver. Use `--prepare-only` to valida
 ```bibtex
 @misc{generalistMRI,
   title = {Solving {3D} Brain {MRI} Tasks Out of the Box with a Frozen Multimodal Language Model},
-  author = {Shuting Xu and others},
+  author = {Shuting Xu and Weidong Guo and Yangyang Li and Bingyan Li and
+            Meng Wang and Lei Liu and Shijing Chen and Hao Zhang and
+            Yaou Liu and Yi Guo and Yuanyuan Wang and Zeju Li},
   year = {2026},
   note = {arXiv:2612.30321}
 }
