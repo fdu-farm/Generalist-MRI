@@ -1,6 +1,10 @@
-# Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model
+<h1 align="center">Solving 3D Brain MRI Tasks Out of the Box<br>with a Frozen Multimodal Language Model</h1>
 
-**[arXiv:2612.30321](https://arxiv.org/abs/2612.30321)** · **[Interactive Website ↗](https://gnit-x.github.io/generalist-mri/)**
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.30321"><img src="https://img.shields.io/badge/arXiv_2612.30321-A32A30?style=flat&amp;logo=arxiv&amp;logoColor=white" height="24" alt="arXiv 2612.30321"></a>
+  &nbsp;
+  <a href="https://gnit-x.github.io/generalist-mri/"><img src="https://img.shields.io/badge/Interactive_Website_%E2%86%97-874025?style=flat" height="24" alt="Interactive Website"></a>
+</p>
 
 ## Overview
 
