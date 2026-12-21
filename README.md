@@ -1,5 +1,7 @@
 # Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model
 
+**[arXiv:2612.30321](https://arxiv.org/abs/2612.30321)** · **[Interactive Website ↗](https://gnit-x.github.io/generalist-mri/)**
+
 ## Overview
 
 We show that a frozen generalist multimodal language model can solve 3D brain MRI segmentation and classification out of the box, without task-specific training, labeled examples, or external medical predictors.
